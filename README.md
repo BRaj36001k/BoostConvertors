@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/e4ed1018-4703-43dd-9e2c-6da2f14f6558?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Boost-Converter
 
 A collection of mini projects in hardware design, PCB layout, simulation, and coding.
